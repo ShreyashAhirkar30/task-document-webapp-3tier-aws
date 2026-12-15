@@ -915,7 +915,7 @@ Designed and deployed a highly available 3-tier web application on AWS using Rea
 
 ## Author
 
-**Prashant Suryawanshi**
+**Shreyash Ahirkar**
 
 AWS / Cloud / DevOps Project
 
